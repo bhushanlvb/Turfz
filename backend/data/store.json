@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "9c768194-6398-468e-907e-2ac6accbee36",
+      "name": "Demo Owner",
+      "email": "owner_demo@example.com",
+      "password": "$2a$10$BnH/Zqsd7b96jyrOFWlazuoOdkAhiWdW8j4LXa8GIDzz4VgxplVA.",
+      "role": "owner"
+    },
+    {
+      "id": "cc431978-cfac-4242-b030-9e056421390e",
+      "name": "lll",
+      "email": "123@2.com",
+      "password": "$2a$10$wLro8Wv11K3FHXn1S0F.1eurN3YJThewG3xsM39xwJkQkGM.fG/2K",
+      "role": "owner"
+    }
+  ],
+  "turfs": [
+    {
+      "id": "turf-1",
+      "name": "Greenfield Sports Turf",
+      "address": "123 Stadium Road, City",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      "price": 500,
+      "is24hrs": true,
+      "owner": {
+        "name": "Owner One",
+        "phone": "+919876543210"
+      },
+      "images": []
+    },
+    {
+      "id": "turf-2",
+      "name": "Demo Turf",
+      "address": "Demo address",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      "price": 500,
+      "is24hrs": true,
+      "owner": {
+        "id": "9c768194-6398-468e-907e-2ac6accbee36",
+        "name": "owner_demo@example.com",
+        "phone": "+919876543210"
+      },
+      "images": []
+    }
+  ],
+  "bookings": []
+}

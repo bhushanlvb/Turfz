@@ -1,0 +1,62 @@
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;background:linear-gradient(180deg,#f3fbf6 0%, #f6fff9 100%);color:#092;}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+.site-header{background:#fff;padding:14px 0;border-bottom:1px solid rgba(0,0,0,0.04)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{width:44px;height:44px;background:#0b5;color:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.brand-title{font-weight:700;color:#0b5}
+.site-nav{display:flex;gap:10px;align-items:center}
+.nav-link{background:transparent;border:0;padding:8px 12px;color:#234}
+.nav-cta{background:#0b5;color:#fff;border-radius:8px;padding:8px 14px;border:0}
+
+.hero{padding:44px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center}
+.hero-left .badge{display:inline-block;background:rgba(11,85,85,0.06);color:#0b5;padding:8px 14px;border-radius:24px;margin-bottom:12px}
+.hero-left h2{font-size:42px;margin:0 0 12px}
+.hero-left .accent{color:#0b8}
+.lead{color:#3a5f45;max-width:520px}
+.hero-cta{margin-top:18px;display:flex;gap:12px}
+.primary{background:#0b5;color:#fff;padding:12px 18px;border-radius:10px;border:0}
+.ghost{background:transparent;border:1px solid rgba(11,85,85,0.12);padding:12px 18px;border-radius:10px}
+.hero-right .hero-image img{width:100%;border-radius:14px;box-shadow:0 8px 24px rgba(11,85,85,0.08)}
+
+.app main{padding:28px 0}
+.turf-card{display:flex;justify-content:space-between;padding:12px;background:#fff;border-radius:8px;margin:8px 0;align-items:center}
+.turf-name{font-weight:600}
+.turf-address{font-size:13px;color:#333}
+.turf-meta{font-size:13px;color:#666}
+.distance{font-weight:700}
+.call, .book-btn{display:inline-block;margin-top:6px;padding:8px 10px;background:#0b5;color:#fff;border-radius:6px;text-decoration:none;border:0}
+.book-btn{background:#0a7}
+
+.owner-create form{display:flex;flex-direction:column;gap:8px;max-width:480px}
+.owner-create label{display:flex;flex-direction:column;font-size:14px}
+.location-row{display:flex;gap:12px;align-items:center}
+.actions{margin-top:8px}
+.msg{color:green}
+.error{color:#a00}
+.loading{color:#036}
+
+.site-footer{background:#072a1c;color:#fff;padding:28px 0;margin-top:40px}
+.site-footer .container{display:flex;justify-content:space-between;align-items:center}
+
+/* Modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center;z-index:60}
+.modal{background:#fff;border-radius:10px;max-width:560px;width:100%;padding:18px;box-shadow:0 14px 40px rgba(2,20,10,0.25)}
+.modal-header{display:flex;justify-content:space-between;align-items:center}
+.modal-close{background:transparent;border:0;font-size:22px}
+.modal-body{margin-top:12px}
+.modal-row{margin:8px 0}
+.modal-row label{display:block}
+.modal-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:14px}
+.btn{padding:10px 14px;border-radius:8px;border:0}
+.btn.ghost{background:#f6faf6}
+.btn.primary{background:#0b5;color:#fff}
+
+/* Auth modal styles overrides */
+.auth-tabs{display:flex;gap:8px;margin-bottom:12px}
+.auth-tabs button{padding:8px 10px;border-radius:8px;border:1px solid #e6f3ef;background:#fff}
+.auth-tabs button.active{background:#0b5;color:#fff;border-color:#0b5}
+.auth-form label{display:flex;flex-direction:column;margin-bottom:8px}
+.auth-actions{margin-top:10px}
